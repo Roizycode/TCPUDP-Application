@@ -1,0 +1,94 @@
+2025-10-16 08:43:50,690 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:43:50,697 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 08:43:54,324 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61524
+2025-10-16 08:43:54,325 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61524
+2025-10-16 08:43:59,377 - TCPServer-8888 - INFO - Client 127.0.0.1:61524 requested disconnect
+2025-10-16 08:45:10,525 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:45:10,531 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 08:45:12,268 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61574
+2025-10-16 08:45:12,270 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61574
+2025-10-16 08:45:17,294 - TCPServer-8888 - INFO - Client 127.0.0.1:61574 requested disconnect
+2025-10-16 08:47:13,137 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:47:13,146 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 08:47:16,270 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61727
+2025-10-16 08:47:16,271 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61727
+2025-10-16 08:49:13,114 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:49:13,119 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 08:49:17,373 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61924
+2025-10-16 08:49:17,374 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61924
+2025-10-16 08:49:22,409 - TCPServer-8888 - INFO - Client 127.0.0.1:61924 requested disconnect
+2025-10-16 08:49:38,032 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:49:38,038 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 08:49:40,394 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61932
+2025-10-16 08:49:40,394 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61932
+2025-10-16 08:49:45,419 - TCPServer-8888 - INFO - Client 127.0.0.1:61932 requested disconnect
+2025-10-16 08:57:08,888 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:57:08,893 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 08:57:12,293 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61431
+2025-10-16 08:57:12,294 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61431
+2025-10-16 08:57:17,329 - TCPServer-8888 - INFO - Client 127.0.0.1:61431 requested disconnect
+2025-10-16 08:57:40,912 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:57:40,918 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 08:57:43,389 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61442
+2025-10-16 08:57:43,389 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61442
+2025-10-16 08:57:48,412 - TCPServer-8888 - INFO - Client 127.0.0.1:61442 requested disconnect
+2025-10-16 08:58:21,748 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:58:21,754 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 08:58:24,336 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61520
+2025-10-16 08:58:24,337 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61520
+2025-10-16 08:58:29,355 - TCPServer-8888 - INFO - Client 127.0.0.1:61520 requested disconnect
+2025-10-16 08:59:37,975 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:59:37,982 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 08:59:41,333 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61611
+2025-10-16 08:59:41,334 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61611
+2025-10-16 08:59:46,356 - TCPServer-8888 - INFO - Client 127.0.0.1:61611 requested disconnect
+2025-10-16 09:01:21,268 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:01:21,273 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 09:01:25,369 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61728
+2025-10-16 09:01:25,370 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61728
+2025-10-16 09:01:30,391 - TCPServer-8888 - INFO - Client 127.0.0.1:61728 requested disconnect
+2025-10-16 09:01:51,932 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:01:51,938 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 09:01:54,375 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61740
+2025-10-16 09:01:54,376 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61740
+2025-10-16 09:01:59,399 - TCPServer-8888 - INFO - Client 127.0.0.1:61740 requested disconnect
+2025-10-16 09:03:14,444 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:03:14,449 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 09:03:18,338 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61839
+2025-10-16 09:03:18,339 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61839
+2025-10-16 09:03:23,405 - TCPServer-8888 - INFO - Client 127.0.0.1:61839 requested disconnect
+2025-10-16 09:08:22,902 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:08:22,908 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 09:08:25,386 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:61643
+2025-10-16 09:08:25,387 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:61643
+2025-10-16 09:08:30,420 - TCPServer-8888 - INFO - Client 127.0.0.1:61643 requested disconnect
+2025-10-16 09:18:09,533 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:18:09,538 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 09:18:13,362 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:63415
+2025-10-16 09:18:13,363 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:63415
+2025-10-16 09:18:18,394 - TCPServer-8888 - INFO - Client 127.0.0.1:63415 requested disconnect
+2025-10-16 09:20:29,660 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:20:29,666 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 09:20:31,384 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:58379
+2025-10-16 09:20:31,384 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:58379
+2025-10-16 09:20:36,400 - TCPServer-8888 - INFO - Client 127.0.0.1:58379 requested disconnect
+2025-10-16 09:21:07,913 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:21:07,918 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 09:21:09,218 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:58392
+2025-10-16 09:21:09,218 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:58392
+2025-10-16 09:21:14,247 - TCPServer-8888 - INFO - Client 127.0.0.1:58392 requested disconnect
+2025-10-16 09:23:21,014 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:23:21,021 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 09:23:23,310 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:53126
+2025-10-16 09:23:23,311 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:53126
+2025-10-16 09:23:28,333 - TCPServer-8888 - INFO - Client 127.0.0.1:53126 requested disconnect
+2025-10-16 12:21:29,856 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 12:21:29,864 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 12:21:32,285 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:65098
+2025-10-16 12:21:32,286 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:65098
+2025-10-16 12:21:37,396 - TCPServer-8888 - INFO - Client 127.0.0.1:65098 requested disconnect
+2025-10-16 12:33:43,285 - TCPServer-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 12:33:43,292 - TCPServer-8888 - INFO - TCP Server started on localhost:8888
+2025-10-16 12:33:46,350 - TCPServer-8888 - INFO - Client connected: 127.0.0.1:55274
+2025-10-16 12:33:46,352 - TCPServer-8888 - INFO - 🔄 Starting client handler for 127.0.0.1:55274
+2025-10-16 12:33:51,377 - TCPServer-8888 - INFO - Client 127.0.0.1:55274 requested disconnect

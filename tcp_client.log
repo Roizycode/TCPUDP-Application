@@ -1,0 +1,42 @@
+2025-10-16 08:57:12,280 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:57:12,281 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 08:57:12,292 - TCPClient-8888 - INFO - Connected successfully in 0.007s
+2025-10-16 08:57:43,382 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:57:43,382 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 08:57:43,388 - TCPClient-8888 - INFO - Connected successfully in 0.005s
+2025-10-16 08:58:24,329 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:58:24,329 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 08:58:24,336 - TCPClient-8888 - INFO - Connected successfully in 0.005s
+2025-10-16 08:59:41,326 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 08:59:41,327 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 08:59:41,333 - TCPClient-8888 - INFO - Connected successfully in 0.005s
+2025-10-16 09:01:25,361 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:01:25,362 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 09:01:25,369 - TCPClient-8888 - INFO - Connected successfully in 0.006s
+2025-10-16 09:01:54,369 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:01:54,369 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 09:01:54,375 - TCPClient-8888 - INFO - Connected successfully in 0.005s
+2025-10-16 09:03:18,333 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:03:18,333 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 09:03:18,338 - TCPClient-8888 - INFO - Connected successfully in 0.004s
+2025-10-16 09:08:25,377 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:08:25,378 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 09:08:25,385 - TCPClient-8888 - INFO - Connected successfully in 0.006s
+2025-10-16 09:18:13,355 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:18:13,356 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 09:18:13,362 - TCPClient-8888 - INFO - Connected successfully in 0.004s
+2025-10-16 09:20:31,376 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:20:31,376 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 09:20:31,384 - TCPClient-8888 - INFO - Connected successfully in 0.006s
+2025-10-16 09:21:09,211 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:21:09,212 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 09:21:09,218 - TCPClient-8888 - INFO - Connected successfully in 0.004s
+2025-10-16 09:23:23,302 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 09:23:23,302 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 09:23:23,310 - TCPClient-8888 - INFO - Connected successfully in 0.006s
+2025-10-16 12:21:32,275 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 12:21:32,276 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 12:21:32,285 - TCPClient-8888 - INFO - Connected successfully in 0.007s
+2025-10-16 12:33:46,339 - TCPClient-8888 - INFO - Configuration validated - Host: localhost, Port: 8888
+2025-10-16 12:33:46,339 - TCPClient-8888 - INFO - Connection attempt 1 to localhost:8888
+2025-10-16 12:33:46,350 - TCPClient-8888 - INFO - Connected successfully in 0.008s
